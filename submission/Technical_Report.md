@@ -405,4 +405,6 @@ A leakage-safe, reproducible pipeline compared a baseline and four taught classi
 
 ## Appendix B. Reproducibility summary
 
+**Public repository:** https://github.com/theEvile/CSE383-Human-Activity-Recognition (branch main). It holds the code, tests, frozen outputs, report sources and this submission package, and excludes the raw dataset. The frozen run was produced from local commit 0fedc8a0c605; the public repository starts from a single upload commit of the same files, so that hash does not appear in its history.
+
 Full instructions are in submission/REPRODUCIBILITY.md. In short, from the project folder on Windows: extract the official UCI archive into data/raw/, run setup.bat, then run.bat. The frozen candidate is git commit 0fedc8a0c605 with dataset SHA-256 ed17e2629b33d734...; outputs are in outputs/, models/ and reports/.

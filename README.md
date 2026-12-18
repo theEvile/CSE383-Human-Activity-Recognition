@@ -89,6 +89,10 @@ These are this project's own measurements; no external benchmark figures are cla
 
 Rebuilding these files only reads the frozen artifacts and never trains or evaluates a model (see `submission/REPRODUCIBILITY.md`).
 
+## Public repository
+
+https://github.com/theEvile/CSE383-Human-Activity-Recognition
+
 ## Dataset attribution
 
 Anguita, D., Ghio, A., Oneto, L., Parra, X., & Reyes-Ortiz, J. L. (2013). *A Public Domain Dataset for Human Activity

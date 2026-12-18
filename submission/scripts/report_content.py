@@ -436,6 +436,7 @@ def build(d):
       "subsamples; use the true labels only diagnostically (for example adjusted Rand index) and never for fitting.")
 
     H(1, "Appendix B. Reproducibility summary")
+    P("**Public repository:** https://github.com/theEvile/CSE383-Human-Activity-Recognition (branch main). It holds the code, tests, frozen outputs, report sources and this submission package, and excludes the raw dataset. The frozen run was produced from local commit " + commit[:12] + "; the public repository starts from a single upload commit of the same files, so that hash does not appear in its history.")
     P("Full instructions are in submission/REPRODUCIBILITY.md. In short, from the project folder on Windows: extract the official UCI archive into data/raw/, run setup.bat, then run.bat. "
       f"The frozen candidate is git commit {commit[:12]} with dataset SHA-256 {sha[:16]}...; outputs are in outputs/, models/ and reports/.")
     return B
