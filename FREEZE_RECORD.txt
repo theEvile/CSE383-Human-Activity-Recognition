@@ -1,0 +1,8 @@
+Freeze timestamp: 2026-12-13T02:46:38.0820097+02:00
+Git HEAD: 0fedc8a0c6054a47045598bafc4c8e8de0b2e7dd
+Dataset SHA256: ed17e2629b33d7342034c5155390d248fab9a679dac220c37048ac6dc11a4c9b
+Pipeline status: PASS
+Tests: 17 passed
+Best model: SVM_RBF
+Test accuracy: 0.955209
+Macro F1: 0.954598

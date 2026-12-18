@@ -1,0 +1,4 @@
+# OPTIONAL: only needed to rebuild the report PDF, figures and dashboard (submission/scripts/).
+# The ML pipeline itself needs only requirements.txt. Pins taken from the assistant's build sandbox (Linux).
+reportlab==5.0.1
+pillow==13.0.0.post1
